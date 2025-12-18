@@ -1,0 +1,22 @@
+SpeedDemonYT:
+  base:
+    world: world
+    X: -290.35455042944665
+    Y: 66.0
+    Z: 40.27961216087839
+  end:
+    world: world
+    X: -642.6999999880791
+    Y: 24.0
+    Z: -163.550738766034
+  stash:
+    world: world_the_end
+    X: -446.2661682416922
+    Y: 54.0
+    Z: 8.257149499908689
+ClownPierce:
+  base:
+    world: world_the_end
+    X: -441.3577966245026
+    Y: 55.0
+    Z: 3.562341762048807
